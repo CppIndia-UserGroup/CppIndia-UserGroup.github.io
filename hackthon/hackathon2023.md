@@ -4,10 +4,7 @@ title: <h1 style="font-size:2.5em"><center>Time Travel Debugging Hackathon 2023<
 permalink: /hackthon/hackathon2023
 toc: false
 widget: false
-speakers: true
-registerforCppIndiaCon: true
-joinCppIndia: false
-cppindiaconsponsors: true
+joinCppIndia: true
 ---
 
 [![Time Travel Debugging Hackathon](/assets/images/hackathon/hackathon.png "Time Travel Debugging Hackathon")](/hackthon/hackathon-reg-form)

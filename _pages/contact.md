@@ -4,9 +4,7 @@ title: Contact Us
 permalink: /contact
 toc: false
 widget: false
-registerforCppIndiaCon: true
-joinCppIndia: false
-speakers: true
+joinCppIndia: true
 ---
 
 ## Email

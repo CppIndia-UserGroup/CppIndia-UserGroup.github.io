@@ -1,12 +1,12 @@
-# Use the official Jekyll image as the base image
-FROM jekyll/jekyll:latest
+# Ruby 3.3: the github-pages gem pins Jekyll 3.9.x, which needs the `csv`
+# library that Ruby 3.4+ (used by jekyll/jekyll:latest) no longer bundles.
+FROM ruby:3.3
 
 # Set the working directory inside the container
 WORKDIR /srv/jekyll
 
-# Install Jekyll and other dependencies
-RUN gem install jekyll
-RUN gem install bundler -v 2.2.19
+# Install the bundler version that Gemfile.lock was created with
+RUN gem install bundler -v 2.4.12
 
 # Install the bundle
 COPY Gemfile Gemfile.lock ./
@@ -17,4 +17,4 @@ RUN bundle install
 EXPOSE 4000
 
 # Start the Jekyll server when the container runs
-CMD ["jekyll", "serve", "--host", "0.0.0.0"]
+CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0"]
