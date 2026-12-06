@@ -4,10 +4,7 @@ layout: single
 permalink: /hackthon/welcome-to-ttd
 toc: false
 widget: false
-speakers: true
-registerforCppIndiaCon: true
-joinCppIndia: false
-cppindiaconsponsors: true
+joinCppIndia: true
 ---
 
 ![CppIndiaCon](/assets/images/hackathon/TTD.png "TTD Hackathon 2023")

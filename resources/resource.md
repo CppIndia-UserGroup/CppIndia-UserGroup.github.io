@@ -4,9 +4,7 @@ title: Resources
 permalink: /resources/resources
 toc: false
 widget: false
-registerforCppIndiaCon: true
-joinCppIndia: false
-speakers: true
+joinCppIndia: true
 
 ---
 

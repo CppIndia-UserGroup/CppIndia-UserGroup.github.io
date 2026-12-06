@@ -5,9 +5,7 @@ layout: home
 title: "About CppIndia"
 widget: false
 permalink: /about_us
-registerforCppIndiaCon: true
-joinCppIndia: false
-speakers: true
+joinCppIndia: true
 ---
 
 ## Who Are We?

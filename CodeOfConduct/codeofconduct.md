@@ -4,8 +4,7 @@ title: Code Of Conduct
 permalink: CodeOfConduct/codeofconduct
 toc: false
 widget: false
-registerforCppIndiaCon: true
-joinCppIndia: false
+joinCppIndia: true
 ---
 
 ## Code Of Conduct

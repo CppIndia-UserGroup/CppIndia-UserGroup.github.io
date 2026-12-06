@@ -5,10 +5,7 @@ permalink: /team
 toc: false
 widget: false
 # classes: wide
-speakers: true
-registerforCppIndiaCon: true
-joinCppIndia: false
-cppindiaconsponsors: true
+joinCppIndia: true
 ---
 <style type="text/css" rel="stylesheet">
 thead { visibility: hidden; }

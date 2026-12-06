@@ -4,8 +4,7 @@ title: Sponsors Space
 permalink: /Sponsors/Sponsor/
 toc: true
 widget: false
-registerforCppIndiaCon: true
-joinCppIndia: false
+joinCppIndia: true
 ---
 
 ## How to sponsor CppIndia
